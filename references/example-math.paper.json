@@ -1,0 +1,29 @@
+{
+ "id": "math-demo",
+ "title": "数学公式演示（原创小测）",
+ "short": "公式演示",
+ "tag": "MATH DEMO",
+ "grade": "七年级",
+ "subject": "数学",
+ "sections": [
+  {"name": "计算", "items": [
+   {"label": "1", "html": "计算：$\\frac{3}{4}+\\frac{1}{6}=$ [[$\\frac{11}{12}$]]　　$(-2)^3\\times\\frac{1}{4}=$ [[$-2$]]",
+    "analysis": "异分母分数相加先通分：$\\frac{3}{4}+\\frac{1}{6}=\\frac{9}{12}+\\frac{2}{12}=\\frac{11}{12}$；$(-2)^3=-8$，再乘 $\\frac14$ 得 $-2$。"},
+   {"label": "2", "html": "化简：$\\sqrt{12}-\\sqrt{3}=$ [[$\\sqrt{3}$]]",
+    "analysis": "$\\sqrt{12}=\\sqrt{4\\times3}=2\\sqrt{3}$，所以 $2\\sqrt3-\\sqrt3=\\sqrt3$。"}
+  ]},
+  {"name": "解方程", "items": [
+   {"label": "3", "html": "解方程组：$$\\begin{cases}x+y=5\\\\2x-y=1\\end{cases}$$",
+    "answerSteps": ["①＋②，得 $3x=6$，所以 $x=2$。", "把 $x=2$ 代入①，得 $y=3$。", "所以方程组的解是 $\\begin{cases}x=2\\\\y=3\\end{cases}$"],
+    "analysis": "两个方程中 $y$ 的系数互为相反数，直接相加就能消去 $y$（加减消元法）。"},
+   {"label": "4", "html": "一元二次方程 $x^2-5x+6=0$ 的两个根是 [[$x_1=2,\\ x_2=3$]]",
+    "analysis": "因式分解：$x^2-5x+6=(x-2)(x-3)=0$。也可以用求根公式 \\(x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\)。"}
+  ]},
+  {"name": "几何", "items": [
+   {"label": "5", "html": "直角三角形两条直角边分别是 3 和 4，斜边长是 [[5]]；面积是 [[6]]。",
+    "analysis": "勾股定理 $$a^2+b^2=c^2\\Rightarrow c=\\sqrt{3^2+4^2}=5$$ 面积 $S=\\frac12\\times3\\times4=6$。"},
+   {"label": "6", "html": "圆的半径为 $r=2$，它的面积是多少？", "answer": "$S=\\pi r^2=4\\pi$",
+    "analysis": "直接代入圆面积公式 $S=\\pi r^2$。"}
+  ]}
+ ]
+}
